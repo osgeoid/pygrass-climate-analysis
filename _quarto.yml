@@ -31,6 +31,7 @@ lang: en
 filters:
   - assets/i18n.lua
   - assets/ledger-links.lua
+  - assets/callouts.lua
 osgeoid:
   site-url: https://osgeo.id/pygrass-climate-analysis/
 
@@ -131,6 +132,7 @@ format:
     theme:
       - cosmo
       - assets/css/custom.scss
+      - assets/css/tutorial.scss
     css:
       - assets/css/fonts.css
     title-block-style: none
