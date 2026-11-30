@@ -1,0 +1,58 @@
+---
+title: "Analisis iklim dengan PyGRASS"
+description: "Seri tutorial OSGeo Indonesia: analisis iklim di GRASS yang dikendalikan dari Python, dengan data AgERA5 untuk Nusa Tenggara Timur."
+toc: false
+---
+
+# Analisis iklim dengan PyGRASS
+
+Seri tutorial tujuh bab tentang analisis iklim dengan [GRASS](https://grass.osgeo.org/) 8.5, yang dikendalikan dari Python
+dan sebagian besar melalui pustaka pygrass. Studi kasusnya adalah data cuaca harian
+[AgERA5](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview) untuk wilayah Nusa
+Tenggara Timur (NTT). Seri ini menghitung evapotranspirasi acuan di GRASS dan memeriksanya terhadap milik AgERA5,
+membangun Evaporative Demand Drought Index (EDDI) darinya, meringkas EDDI per kabupaten/kota, dan menentukan tanggal
+awal musim hujan.
+
+Seri ini ditulis untuk pembaca yang terbiasa dengan Python dan data iklim atau SIG, tetapi baru mengenal GRASS.
+
+## Bab
+
+| | Bab | Yang Anda bangun |
+|---|---|---|
+| 1 | [Persiapan dan perencanaan data](01-setup-and-data-planning.ipynb) | Sesi GRASS yang dimulai dari Python, sebuah project, region yang sejajar dengan grid AgERA5, dan satu hari data yang diimpor serta diperiksa terhadap sumbernya |
+| 2 | [GRASS untuk data iklim](02-grass-for-climate.ipynb) | Data suhu maksimum dan minimum harian satu tahun sebagai deret waktu GRASS; region, aljabar raster, mask, temporal framework, dan impor paralel |
+| 3 | [Mengimpor rekaman data dan memeriksanya](03-import-and-qc.ipynb) | Enam variabel AgERA5 untuk 1979-2025 sebagai deret waktu GRASS, dengan pemeriksaan kualitas |
+| 4 | [Evapotranspirasi acuan di GRASS](04-reference-et.ipynb) | Evapotranspirasi acuan ASCE untuk setiap hari dalam rekaman, diperiksa terhadap milik AgERA5 |
+| 5 | [Evaporative Demand Drought Index](05-eddi.ipynb) | EDDI bulanan pada empat skala waktu, kategori kekeringan, dan satu kejadian yang diikuti melalui keempatnya |
+| 6 | [Analisis dan komunikasi](06-analysis-and-communication.ipynb) | EDDI per kabupaten/kota, perbandingan setiap El Nino dalam rekaman, peta animasi, ekspor, dan manifest |
+| 7 | [Kapan hujan dimulai](07-rainy-season-onset.ipynb) | Awal musim hujan menurut aturan BMKG dan menurut aturan kumulatif, serta uji apakah awal musim datang lebih lambat pada musim El Nino |
+
+Setiap bab dibuka dengan "Sekilas": apa yang dibangunnya, apa yang diperlukannya dari bab-bab sebelumnya, dan berapa
+lama waktu eksekusinya saat diuji.
+
+## Sebelum mulai
+
+- **Perangkat lunak:** satu environment conda, [`environment.yml`](../environment.yml), dengan GRASS 8.5 dari
+  conda-forge. Bab 1 menjelaskan instalasinya di Windows, tempat seri ini ditulis dan diuji, serta di Linux dan macOS.
+- **Data:** AgERA5 dari Copernicus Climate Data Store, yang memerlukan akun gratis (Bab 1), atau arsip AgERA5 lokal
+  jika Anda memilikinya. Unduhan, GRASS database, dan keluaran disimpan di folder yang Anda pilih di
+  [`config.yml`](../config.yml), di luar folder yang disinkronkan ke cloud.
+- **Notebook:** setiap bab di situs ini adalah notebook Jupyter yang ditampilkan beserta keluaran dari eksekusi
+  penulis. Tautan "View source" di bagian bawah setiap halaman membukanya di GitHub, tempat Anda dapat mengunduh dan
+  menjalankannya sendiri.
+- **Bahasa:** teks diterjemahkan dari edisi bahasa Inggris; kode, keluaran sel, dan label gambar tetap dalam bahasa
+  Inggris (lihat Bab 1).
+
+## Asal angka-angka
+
+Setiap angka dalam bab-bab tutorial berasal dari keluaran sel di bab yang sama atau dari satu baris di
+[halaman sumber](sources.qmd), yang menyatakan cara pengukurannya atau tempat angka itu dibaca.
+
+## English
+
+Seluruh seri ini juga tersedia dalam [bahasa Inggris](../en/index.qmd).
+
+## Repositori
+
+Kode sumber, issue, dan riwayat: [github.com/osgeoid/pygrass-climate-analysis](https://github.com/osgeoid/pygrass-climate-analysis).
+Pengelola: Benny Istanto. Bagian dari tutorial [OSGeo Indonesia](https://osgeo.id/).

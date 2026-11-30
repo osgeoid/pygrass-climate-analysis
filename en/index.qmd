@@ -1,0 +1,54 @@
+---
+title: "Climate analysis with PyGRASS"
+description: "A tutorial series by OSGeo Indonesia: climate analysis in GRASS driven from Python, on AgERA5 data for Nusa Tenggara Timur."
+toc: false
+---
+
+# Climate analysis with PyGRASS
+
+A tutorial series in seven chapters on climate analysis with [GRASS](https://grass.osgeo.org/) 8.5, driven from Python
+and mostly through its pygrass library. The study case is daily [AgERA5](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview)
+weather for Nusa Tenggara Timur (NTT). The series computes reference evapotranspiration in GRASS and checks it against
+AgERA5's own, builds the Evaporative Demand Drought Index (EDDI) from it, summarises EDDI by district, and dates the
+start of the rainy season.
+
+It is written for readers who are at home with Python and with climate or GIS data, but new to GRASS.
+
+## Chapters
+
+| | Chapter | What you build |
+|---|---|---|
+| 1 | [Setup and data planning](01-setup-and-data-planning.ipynb) | A GRASS session started from Python, a project, a region that lines up with the AgERA5 grid, and one day of data imported and checked against its source |
+| 2 | [GRASS for climate data](02-grass-for-climate.ipynb) | One year of daily maximum and minimum temperature as GRASS time series; the region, raster algebra, masks, the temporal framework and parallel imports |
+| 3 | [Importing the record and checking it](03-import-and-qc.ipynb) | Six AgERA5 variables for 1979-2025 as GRASS time series, with quality checks |
+| 4 | [Reference evapotranspiration in GRASS](04-reference-et.ipynb) | Daily ASCE reference evapotranspiration for every day of the record, checked against AgERA5's |
+| 5 | [The Evaporative Demand Drought Index](05-eddi.ipynb) | Monthly EDDI at four timescales, drought categories, and one event followed through them |
+| 6 | [Analysis and communication](06-analysis-and-communication.ipynb) | EDDI by district, every El Nino of the record compared, an animated map, exports and a manifest |
+| 7 | [When the rains start](07-rainy-season-onset.ipynb) | The start of the rainy season by BMKG's rule and by a cumulative rule, and a test of whether it comes later in El Nino seasons |
+
+Each chapter opens with "At a glance": what it builds, what it needs from the chapters before it, and how long it took
+to run when it was tested.
+
+## Before you start
+
+- **Software:** one conda environment, [`environment.yml`](../environment.yml), with GRASS 8.5 from conda-forge.
+  Chapter 1 explains the install on Windows, where the series was written and tested, and on Linux and macOS.
+- **Data:** AgERA5 from the Copernicus Climate Data Store, which needs a free account (Chapter 1), or a local AgERA5
+  archive if you have one. Downloads, the GRASS database and outputs go to folders you choose in
+  [`config.yml`](../config.yml), outside any cloud-synced folder.
+- **The notebooks:** every chapter on this site is a Jupyter notebook shown with the outputs of the author's run.
+  The "View source" link at the foot of each page opens it on GitHub, where you can download it and run it yourself.
+
+## Where the numbers come from
+
+Every number in the chapters comes from a cell output in the same chapter or from a row of the
+[sources page](sources.qmd), which says how it was measured or where it was read.
+
+## Bahasa Indonesia
+
+The whole series is also available in [Bahasa Indonesia](../id/index.qmd).
+
+## Repository
+
+Source, issues and history: [github.com/osgeoid/pygrass-climate-analysis](https://github.com/osgeoid/pygrass-climate-analysis).
+Maintainer: Benny Istanto. Part of the tutorials of [OSGeo Indonesia](https://osgeo.id/).
