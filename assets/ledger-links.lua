@@ -15,7 +15,7 @@ function Inlines(inlines)
   local i = 1
   while i <= #inlines do
     local a, b, c = inlines[i], inlines[i + 1], inlines[i + 2]
-    if is_ledger_word(a) and b and b.t == "Space" and c and c.t == "Str" then
+    if is_ledger_word(a) and b and (b.t == "Space" or b.t == "SoftBreak") and c and c.t == "Str" then
       local id, rest = c.text:match("^([A-E]%d+)(.*)$")
       if id then
         out:insert(a)

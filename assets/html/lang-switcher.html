@@ -30,7 +30,7 @@
     if (!t) {
       a.setAttribute("title", isId
         ? "This page has no English version yet: go to the English section"
-        : "Halaman ini belum ada dalam Bahasa Indonesia: buka bagian berbahasa Indonesia");
+        : "Halaman ini belum ada dalam bahasa Indonesia: buka bagian berbahasa Indonesia");
     }
   });
 
@@ -54,10 +54,10 @@
     '<a class="lang-hint-go" hreflang="id"></a>' +
     '<button type="button" class="lang-hint-close" aria-label="Tutup">&times;</button>';
   bar.querySelector(".lang-hint-text").textContent = t
-    ? "Halaman ini tersedia dalam Bahasa Indonesia."
-    : "Situs ini juga tersedia dalam Bahasa Indonesia.";
+    ? "Halaman ini tersedia dalam bahasa Indonesia."
+    : "Situs ini juga tersedia dalam bahasa Indonesia.";
   var go = bar.querySelector(".lang-hint-go");
-  go.textContent = "Baca dalam Bahasa Indonesia";
+  go.textContent = "Baca dalam bahasa Indonesia";
   go.setAttribute("href", target);
   bar.querySelector(".lang-hint-close").addEventListener("click", function () {
     try { localStorage.setItem(KEY, "1"); } catch (e) { /* storage blocked */ }
