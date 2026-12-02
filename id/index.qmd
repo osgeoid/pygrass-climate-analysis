@@ -15,6 +15,32 @@ awal musim hujan.
 
 Seri ini ditulis untuk pembaca yang terbiasa dengan Python dan data iklim atau SIG, tetapi baru mengenal GRASS.
 
+## Alur kerja
+
+Setiap kotak adalah sumber data atau sekumpulan peta GRASS; setiap panah adalah satu langkah, diberi label bab yang
+mengerjakannya.
+
+```{mermaid}
+%%{init: {"theme": "neutral"}}%%
+flowchart TB
+  A["Cuaca harian AgERA5<br/>Copernicus CDS"] -->|Bab 1| P["Project dan region GRASS<br/>sejajar dengan grid AgERA5"]
+  P -->|Bab 2| L["tmax_2015, tmin_2015<br/>satu tahun, untuk mempelajari alatnya"]
+  P -->|Bab 3| R["enam deret waktu harian, 1979-2025<br/>tmax, tmin, tdew, ws10, srad, et0"]
+  A --> R
+  D["Elevasi<br/>Copernicus GLO-90"] -->|Bab 4| E["elev<br/>elevasi per sel AgERA5"]
+  R -->|Bab 4| ET["etos, etrs<br/>ET acuan per hari,<br/>etos diperiksa terhadap et0"]
+  E --> ET
+  ET -->|Bab 5| EDDI["eddi_01m ... eddi_12m<br/>EDDI pada empat skala waktu"]
+  B["Kabupaten/kota<br/>geoBoundaries"] -->|Bab 6| DI["districts_r<br/>kabupaten/kota di NTT"]
+  N["Episode El Nino<br/>NOAA RONI"] --> OUT
+  EDDI -->|Bab 6| OUT["EDDI per kabupaten/kota, kejadian El Nino<br/>peta animasi, ekspor"]
+  DI --> OUT
+  A -->|Bab 7| PR["precip, precip_das<br/>hujan harian dan dasarian"]
+  PR -->|Bab 7| ON["onset_cum<br/>awal musim hujan"]
+  DI --> ON
+  N --> ON
+```
+
 ## Bab
 
 | | Bab | Yang Anda bangun |

@@ -14,6 +14,31 @@ start of the rainy season.
 
 It is written for readers who are at home with Python and with climate or GIS data, but new to GRASS.
 
+## The workflow
+
+Each box is a source or a set of GRASS maps; each arrow is a step, labelled with the chapter that takes it.
+
+```{mermaid}
+%%{init: {"theme": "neutral"}}%%
+flowchart TB
+  A["AgERA5 daily weather<br/>Copernicus CDS"] -->|Ch 1| P["GRASS project and region<br/>matched to the AgERA5 grid"]
+  P -->|Ch 2| L["tmax_2015, tmin_2015<br/>one year, to learn the tools"]
+  P -->|Ch 3| R["six daily time series, 1979-2025<br/>tmax, tmin, tdew, ws10, srad, et0"]
+  A --> R
+  D["Elevation<br/>Copernicus GLO-90"] -->|Ch 4| E["elev<br/>elevation per AgERA5 cell"]
+  R -->|Ch 4| ET["etos, etrs<br/>reference ET per day,<br/>etos checked against et0"]
+  E --> ET
+  ET -->|Ch 5| EDDI["eddi_01m ... eddi_12m<br/>EDDI at four timescales"]
+  B["Districts<br/>geoBoundaries"] -->|Ch 6| DI["districts_r<br/>NTT districts"]
+  N["El Nino episodes<br/>NOAA RONI"] --> OUT
+  EDDI -->|Ch 6| OUT["EDDI by district, El Nino events<br/>animated map, exports"]
+  DI --> OUT
+  A -->|Ch 7| PR["precip, precip_das<br/>daily and dasarian rain"]
+  PR -->|Ch 7| ON["onset_cum<br/>start of the rainy season"]
+  DI --> ON
+  N --> ON
+```
+
 ## Chapters
 
 | | Chapter | What you build |
