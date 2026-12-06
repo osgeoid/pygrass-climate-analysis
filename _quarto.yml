@@ -123,6 +123,8 @@ website:
     left: |
       <span class="t-en">A tutorial series by OSGeo Indonesia.</span><span class="t-id">Seri tutorial dari OSGeo Indonesia.</span>
       <a href="https://osgeo.id/">osgeo.id</a>
+      <br><a class="t-en" href="https://osgeo.id/en/privacy.html">Privacy</a><a class="t-id" href="https://osgeo.id/id/privacy.html">Privasi</a>
+      &middot; <a href="#" class="consent-settings"><span class="t-en">Cookie settings</span><span class="t-id">Pengaturan cookie</span></a>
     right: |
       <span class="t-en">Code and text under the</span><span class="t-id">Kode dan teks berlisensi</span>
       <a href="https://github.com/osgeoid/pygrass-climate-analysis/blob/main/LICENSE">Mozilla Public License 2.0</a>
@@ -144,3 +146,7 @@ format:
     code-copy: true
     include-after-body:
       - assets/html/lang-switcher.html
+      # Consent banner and visitor statistics, shared by osgeo.id and all its tutorials. It is
+      # maintained in osgeoid/osgeoid.github.io (assets/js/consent.js); do not copy it here.
+      - text: |
+          <script src="https://osgeo.id/assets/js/consent.js"></script>
