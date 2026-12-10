@@ -1,11 +1,16 @@
 # Climate analysis with PyGRASS
 
-A tutorial series by [OSGeo Indonesia](https://osgeo.id/) on climate analysis with [GRASS](https://grass.osgeo.org/) 8.5
-driven from Python, mostly through its pygrass library. The study case is daily
-[AgERA5](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview) weather for Nusa
-Tenggara Timur (NTT), Indonesia.
+A tutorial series by [OSGeo Indonesia](https://osgeo.id/). Bahasa Indonesia: [README.id.md](README.id.md).
 
 **Read it at [osgeo.id/pygrass-climate-analysis](https://osgeo.id/pygrass-climate-analysis/)**, in English or Bahasa Indonesia.
+
+![A savanna landscape in Nusa Tenggara Timur, dry on the left and green under rain clouds on the right, with raster cells over the land and rain bars along the foot](assets/figures/dry-to-wet.svg)
+
+Climate analysis with [GRASS](https://grass.osgeo.org/) 8.5 driven from Python, mostly through its pygrass library, on
+47 years of daily [AgERA5](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview)
+weather for Nusa Tenggara Timur (NTT), Indonesia: reference evapotranspiration, the Evaporative Demand Drought Index
+(EDDI), EDDI by district and across every El Nino of 1979-2025, and the start of the rainy season. Results are checked
+as they are made, and every chapter ends with a checkpoint.
 
 | | Chapter | Bab |
 |---|---|---|
@@ -20,6 +25,21 @@ Tenggara Timur (NTT), Indonesia.
 ## Who it is for
 
 Readers at home with Python and with climate or GIS data, but new to GRASS. Each chapter builds on the ones before it.
+
+## What this tutorial is, and is not
+
+A tutorial about doing climate analysis in GRASS from Python, and about checking each result. It is not a drought
+monitor or a season forecast, and its maps are not advice for planting or for managing water.
+
+- The data come from AgERA5, a 0.1 degree grid derived from the ERA5 reanalysis, not from rain gauges.
+- The rainy-season dates apply BMKG's rule to each grid cell, not to BMKG's season zones: they are not BMKG's dates.
+- EDDI measures evaporative demand, not drought on the ground; its baseline and categories are choices the chapters
+  explain.
+- The results are about NTT from 1979 to 2025. The methods carry over; the numbers do not.
+- It uses the parts of GRASS this analysis needs, mostly rasters and the temporal framework, not all of GRASS.
+
+The home page of the site says more: [English](https://osgeo.id/pygrass-climate-analysis/en/),
+[Bahasa Indonesia](https://osgeo.id/pygrass-climate-analysis/id/).
 
 ## Running the chapters
 
@@ -44,7 +64,7 @@ Every number in the chapters comes from a cell output in the same chapter or fro
 
 | Path | What it holds |
 |---|---|
-| `en/`, `id/` | the chapters as executed notebooks, the landing pages and the sources pages, in English and Bahasa Indonesia |
+| `en/`, `id/` | the chapters as executed notebooks, the home pages and the sources pages, in English and Bahasa Indonesia |
 | `src/pgca/` | the helper package the chapters import |
 | `config.yml`, `environment.yml` | settings read by every chapter, and the conda environment |
 | `_quarto.yml`, `index.qmd`, `assets/` | the website, in the structure and style of [osgeo.id](https://osgeo.id/) |
@@ -58,5 +78,6 @@ outputs, so publishing needs neither GRASS nor the data.
 Maintained by Benny Istanto for OSGeo Indonesia. Questions and corrections:
 [issues](https://github.com/osgeoid/pygrass-climate-analysis/issues).
 
-Licensed under the [Mozilla Public License 2.0](LICENSE). AgERA5 data are from the Copernicus Climate Change Service
-(CC-BY licence; see Chapter 1, section 4).
+Code and text under the [Mozilla Public License 2.0](LICENSE). The data keep their own terms: AgERA5 is from the
+Copernicus Climate Change Service under the CC-BY licence (Chapter 1, section 4); the geoBoundaries district and
+province layers are under CC BY 3.0 IGO and ODbL 1.0 (Chapter 6).
