@@ -1,4 +1,4 @@
-# Climate analysis with PyGRASS
+# Drought and rainy-season analysis with GRASS and Python
 
 A tutorial series by [OSGeo Indonesia](https://osgeo.id/). Bahasa Indonesia: [README.id.md](README.id.md).
 

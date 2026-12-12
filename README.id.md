@@ -1,4 +1,4 @@
-# Analisis iklim dengan PyGRASS
+# Analisis kekeringan dan musim hujan dengan GRASS dan Python
 
 Seri tutorial dari [OSGeo Indonesia](https://osgeo.id/). English: [README.md](README.md).
 

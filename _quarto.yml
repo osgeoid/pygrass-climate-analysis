@@ -36,7 +36,7 @@ osgeoid:
   site-url: https://osgeo.id/pygrass-climate-analysis/
 
 website:
-  title: "Climate analysis with PyGRASS"
+  title: "Drought and rainy-season analysis with GRASS and Python"
   site-url: https://osgeo.id/pygrass-climate-analysis/
   favicon: assets/brand/osgeoid-emblem-circle.png
   page-navigation: true
@@ -56,9 +56,9 @@ website:
     title: false
     left:
       - href: en/index.qmd
-        text: '<span class="en-only">Climate analysis with PyGRASS</span>'
+        text: '<span class="en-only">Drought and rainy season</span>'
       - href: id/index.qmd
-        text: '<span class="id-only">Analisis iklim dengan PyGRASS</span>'
+        text: '<span class="id-only">Kekeringan dan musim hujan</span>'
       - text: '<span class="en-only">Chapters</span>'
         menu:
           - en/01-setup-and-data-planning.ipynb

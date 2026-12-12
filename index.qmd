@@ -1,7 +1,7 @@
 ---
-title: "Climate analysis with PyGRASS"
-pagetitle: "Climate analysis with PyGRASS"
-description: "A tutorial series by OSGeo Indonesia: climate analysis with GRASS and Python. Seri tutorial OSGeo Indonesia: analisis iklim dengan GRASS dan Python."
+title: "Drought and rainy-season analysis with GRASS and Python"
+pagetitle: "Drought and rainy-season analysis with GRASS and Python"
+description: "A tutorial series by OSGeo Indonesia: drought and rainy-season analysis with GRASS and Python. Seri tutorial OSGeo Indonesia: analisis kekeringan dan musim hujan dengan GRASS dan Python."
 search: false
 toc: false
 # The site lives in en/ and id/. This page only sends each visitor to one of them, chosen from the
@@ -22,6 +22,6 @@ include-in-header:
       </script>
 ---
 
-# Climate analysis with PyGRASS
+# Drought and rainy-season analysis with GRASS and Python
 
 [Bahasa Indonesia](id/index.qmd){lang="id"} · [English](en/index.qmd){lang="en"}

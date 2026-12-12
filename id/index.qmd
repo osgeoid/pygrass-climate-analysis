@@ -1,10 +1,10 @@
 ---
-title: "Analisis iklim dengan PyGRASS"
+title: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
 description: "Seri tutorial OSGeo Indonesia: analisis iklim di GRASS yang dikendalikan dari Python, dengan data AgERA5 untuk Nusa Tenggara Timur."
 toc: false
 ---
 
-# Analisis iklim dengan PyGRASS
+# Analisis kekeringan dan musim hujan dengan GRASS dan Python
 
 ![](../assets/figures/dry-to-wet.svg){fig-alt="Gambar lanskap sabana di Nusa Tenggara Timur, kering di bawah matahari di sebelah kiri dan hijau di bawah awan hujan di sebelah kanan, dengan pohon lontar dan dua rumah adat Sumba. Grid sel raster menutupi daratan di sebelah kanan, dan deretan batang curah hujan di bagian bawah naik dari rendah ke tinggi, dengan batang tinggi pertama berwarna hijau." width="100%"}
 
@@ -112,9 +112,11 @@ lama waktu eksekusinya saat diuji.
   luar folder yang disinkronkan ke cloud.
 - **Dua ukuran:** secara bawaan Bab 3 dan 4 memakai tahun-tahun latihan 2015 dan 2016. Bab 5 sampai 7 memerlukan seluruh
   rekaman: atur `run_full: true` di `config.yml` (Bab 3).
-- **Ruang disk dan waktu:** dengan seluruh rekaman, GRASS database tumbuh menjadi sekitar 1.1 GB dalam sekitar 1.9 juta
-  berkas, ditambah sekitar 0.4 GB berkas AgERA5 yang sudah disiapkan, dan ketujuh bab berjalan sekitar dua setengah jam
-  di komputer penulis, dengan data AgERA5 sudah ada di disk (jumlah angka pada kotak "Sekilas" setiap bab). Mengunduh dari CDS memakan waktu lebih lama: di Bab 3,
+- **Ruang disk dan waktu:** dengan seluruh rekaman, GRASS database tumbuh menjadi sekitar 1.1 GB data dalam sekitar
+  1.9 juta berkas. Ruang disk yang terpakai sekitar 4.3 GB, karena sebagian besar berkas sangat kecil dan sistem berkas
+  juga memerlukan ruang untuk mencatat setiap berkas (drive NTFS di Windows, ledger C120). Berkas AgERA5 yang sudah disiapkan
+  menambah sekitar 0.4 GB. Ketujuh bab berjalan sekitar dua setengah jam di komputer penulis, dengan data AgERA5 sudah
+  ada di disk. Selain ruang disk, angka-angka ini adalah jumlah dari kotak "Sekilas" setiap bab. Mengunduh dari CDS memakan waktu lebih lama: di Bab 3,
   sepuluh unduhan untuk dua tahun memerlukan sekitar 40 menit.
 - **Notebook:** setiap bab di situs ini adalah notebook Jupyter yang ditampilkan beserta keluaran dari eksekusi
   penulis. Tautan "View source" di bagian bawah setiap halaman membukanya di GitHub, tempat Anda dapat mengunduh dan
