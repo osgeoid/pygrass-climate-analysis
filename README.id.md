@@ -6,7 +6,7 @@ Seri tutorial dari [OSGeo Indonesia](https://osgeo.id/). English: [README.md](RE
 
 ![Lanskap sabana di Nusa Tenggara Timur, kering di kiri dan hijau di bawah awan hujan di kanan, dengan sel raster di atas daratan dan batang curah hujan di bagian bawah](assets/figures/dry-to-wet.svg)
 
-Analisis iklim dengan [GRASS](https://grass.osgeo.org/) 8.5 yang dikendalikan dari Python, sebagian besar melalui
+Analisis kekeringan dan musim hujan dengan [GRASS](https://grass.osgeo.org/) 8.5 yang dikendalikan dari Python, sebagian besar melalui
 pustaka pygrass, pada 47 tahun data cuaca harian
 [AgERA5](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview) untuk Nusa Tenggara
 Timur (NTT): evapotranspirasi acuan, Evaporative Demand Drought Index (EDDI), EDDI per kabupaten/kota dan untuk setiap

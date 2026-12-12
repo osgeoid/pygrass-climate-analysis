@@ -1,6 +1,6 @@
 ---
 title: "Drought and rainy-season analysis with GRASS and Python"
-description: "A tutorial series by OSGeo Indonesia: climate analysis in GRASS driven from Python, on AgERA5 data for Nusa Tenggara Timur."
+description: "A tutorial series by OSGeo Indonesia: drought and rainy-season analysis in GRASS driven from Python, on AgERA5 data for Nusa Tenggara Timur."
 toc: false
 ---
 

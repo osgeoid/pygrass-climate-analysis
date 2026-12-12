@@ -6,7 +6,7 @@ A tutorial series by [OSGeo Indonesia](https://osgeo.id/). Bahasa Indonesia: [RE
 
 ![A savanna landscape in Nusa Tenggara Timur, dry on the left and green under rain clouds on the right, with raster cells over the land and rain bars along the foot](assets/figures/dry-to-wet.svg)
 
-Climate analysis with [GRASS](https://grass.osgeo.org/) 8.5 driven from Python, mostly through its pygrass library, on
+Drought and rainy-season analysis with [GRASS](https://grass.osgeo.org/) 8.5 driven from Python, mostly through its pygrass library, on
 47 years of daily [AgERA5](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview)
 weather for Nusa Tenggara Timur (NTT), Indonesia: reference evapotranspiration, the Evaporative Demand Drought Index
 (EDDI), EDDI by district and across every El Nino of 1979-2025, and the start of the rainy season. Results are checked

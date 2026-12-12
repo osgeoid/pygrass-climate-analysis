@@ -1,6 +1,6 @@
 ---
 title: "Analisis kekeringan dan musim hujan dengan GRASS dan Python"
-description: "Seri tutorial OSGeo Indonesia: analisis iklim di GRASS yang dikendalikan dari Python, dengan data AgERA5 untuk Nusa Tenggara Timur."
+description: "Seri tutorial OSGeo Indonesia: analisis kekeringan dan musim hujan di GRASS yang dikendalikan dari Python, dengan data AgERA5 untuk Nusa Tenggara Timur."
 toc: false
 ---
 
